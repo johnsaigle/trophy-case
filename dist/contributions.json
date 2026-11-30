@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 2017,
+  "count": 2018,
   "records": [
     {
       "id": "github-issue-aces-Loris-1770",
@@ -106025,14 +106025,14 @@
       "number": 4319,
       "url": "https://github.com/wormhole-foundation/wormhole/pull/4319",
       "title": "lint: prevent hiding lint violations in sdk/ when node/ has errors",
-      "state": "open",
+      "state": "closed",
       "relations": [
         "authored-pr",
         "reviewed-pr"
       ],
       "created_at": "2025-03-28T14:43:22Z",
-      "updated_at": "2026-11-19T22:57:48Z",
-      "merged_at": null,
+      "updated_at": "2026-11-27T15:01:43Z",
+      "merged_at": "2026-11-27T15:01:43Z",
       "head_sha": "adc8e5454862b1970c548a7075d1886de16aa317",
       "review": {
         "count": 3,
@@ -106083,7 +106083,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:87eddf96fc4912ec9942d8a5d1ab4a8136aff01d24dd89fdbef3984bb3db4be8",
+        "source_fingerprint": "sha256:e473d22f34f4dafc82b1e3be83e8035264127b64e4d7cdf0432dcd7e82d1322e",
         "collector_version": 1
       }
     },
@@ -119011,9 +119011,9 @@
         "authored-pr"
       ],
       "created_at": "2026-01-29T18:54:06Z",
-      "updated_at": "2026-08-10T11:24:57Z",
+      "updated_at": "2026-11-27T18:44:21Z",
       "merged_at": null,
-      "head_sha": "b9b002528bc8247e2fdab73da11bdd8d21d03dab",
+      "head_sha": "b5863712b21670a87b73f1b30a75d7ded1ed9397",
       "review": {
         "count": 0,
         "states": [],
@@ -119021,17 +119021,19 @@
         "commented_paths": []
       },
       "files": {
-        "count": 2,
+        "count": 4,
         "complete": true,
         "paths": [
+          "node/pkg/watchers/cosmwasm/tx_status.go",
+          "node/pkg/watchers/cosmwasm/tx_status_test.go",
           "node/pkg/watchers/cosmwasm/watcher.go",
           "node/pkg/watchers/ibc/watcher.go"
         ],
         "flagged": {},
         "language_changes": {
           "go": {
-            "files": 2,
-            "changed_lines": 36,
+            "files": 4,
+            "changed_lines": 157,
             "direct_review_paths": [],
             "evidence_level": "direct-contribution"
           }
@@ -119058,7 +119060,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:6ec5aed77786119b6621ec1923462804ed14a587fc5999ef1c14441e8978e959",
+        "source_fingerprint": "sha256:1eac6e9026910f2957d1db0cc57ffb245cebc054d57c71baea64cae16cdbe445",
         "collector_version": 1
       }
     },
@@ -119857,7 +119859,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-02-13T22:14:29Z",
-      "updated_at": "2026-04-10T14:52:25Z",
+      "updated_at": "2026-11-26T16:59:39Z",
       "merged_at": "2026-04-10T14:52:25Z",
       "head_sha": "a0db1a79cbe3b4d6c85bc3714a4a21abf4e867f3",
       "review": {
@@ -119912,7 +119914,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:9cceb096b1d867dadde5fbea01759de9bc78aa689ddb92aadaa45d0c0eec2401",
+        "source_fingerprint": "sha256:e213b4ac037a0dce816713c831dc2560d23146dfaf11352ff129cccddec48348",
         "collector_version": 1
       }
     },
@@ -121469,7 +121471,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-03-11T19:30:39Z",
-      "updated_at": "2026-03-17T13:40:57Z",
+      "updated_at": "2026-11-26T16:59:29Z",
       "merged_at": "2026-03-17T13:40:57Z",
       "head_sha": "f6e642551cd0fe56bb62f4a8613afc9282bef0db",
       "review": {
@@ -121518,7 +121520,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:f690d06448b5e6a339a594954ddbabbf6bae75707e2ca609d9617d6d9195786f",
+        "source_fingerprint": "sha256:e3eb8005afcb25733be172e08ebd6774931dbd447eca7bfe62818dac3d7e1659",
         "collector_version": 1
       }
     },
@@ -121534,7 +121536,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-03-11T19:51:37Z",
-      "updated_at": "2026-03-17T13:40:54Z",
+      "updated_at": "2026-11-26T16:59:27Z",
       "merged_at": "2026-03-17T13:40:53Z",
       "head_sha": "2bb0e41fb5e8efd7390d2caebce0f52d95256aa5",
       "review": {
@@ -121582,7 +121584,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:48e71206baf7785568431559cf2d2522b9c219f0004b76606efd63f4459195d5",
+        "source_fingerprint": "sha256:cf43a86d86a80516100232d40acdedc86b863e5226d41075d59f55e0be81dd8e",
         "collector_version": 1
       }
     },
@@ -121598,7 +121600,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-03-11T20:59:01Z",
-      "updated_at": "2026-11-02T15:53:51Z",
+      "updated_at": "2026-11-26T16:59:13Z",
       "merged_at": "2026-11-02T15:53:50Z",
       "head_sha": "ac760a408bf29619c9b7ea9fb70f7823852b9134",
       "review": {
@@ -121647,7 +121649,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:89a0cac1f7eed5f2a7b1d52cb8e2cfb6e6e6e5221a8693f71dcf42810ec928a0",
+        "source_fingerprint": "sha256:03e2bebb14018634ab21c45ee235025277e51cc3352c929988c3c17de038ca95",
         "collector_version": 1
       }
     },
@@ -121908,7 +121910,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-03-12T21:04:22Z",
-      "updated_at": "2026-04-22T19:53:13Z",
+      "updated_at": "2026-11-26T16:59:34Z",
       "merged_at": null,
       "head_sha": "fc10902269355fdfd28dd9b0a6f8121e1388927e",
       "review": {
@@ -121956,7 +121958,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:6c7ae7ba5f8249131d60200df0fe3f1f5a40ad5ad8933d6a66c2088cb10c7769",
+        "source_fingerprint": "sha256:e8d7635f5e808d94d6609377bfc28fbb1387495386cbf4c3382b3d42ec8225e1",
         "collector_version": 1
       }
     },
@@ -122675,7 +122677,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-04-02T17:05:29Z",
-      "updated_at": "2026-04-20T17:52:47Z",
+      "updated_at": "2026-11-26T16:59:35Z",
       "merged_at": "2026-04-09T11:39:55Z",
       "head_sha": "398d6ff40204fd1935062f0534497526a5405cdc",
       "review": {
@@ -122727,7 +122729,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:c18d33bbc3530718f339dbd8ed968b54967b6d1b164fb142a4bb98ac5af2cde3",
+        "source_fingerprint": "sha256:c43e136536dd91b133082f08f0a4d53ec92602baf08a2204ca65b034ea521df5",
         "collector_version": 1
       }
     },
@@ -122838,7 +122840,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-04-10T14:18:14Z",
-      "updated_at": "2026-04-11T22:46:34Z",
+      "updated_at": "2026-11-26T16:59:40Z",
       "merged_at": "2026-04-11T22:46:34Z",
       "head_sha": "24c193925b6d2c620462117da85532d3c5eaa95a",
       "review": {
@@ -122872,7 +122874,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:751a462d32afe61feb1092a2101b5ba5c38048b9379f550bf3114ee29246fc2b",
+        "source_fingerprint": "sha256:042e705509416132e5f9010205bb1bca392020fc6569c696c794f98135ceeb50",
         "collector_version": 1
       }
     },
@@ -123795,7 +123797,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-04-21T22:19:16Z",
-      "updated_at": "2026-04-24T14:55:22Z",
+      "updated_at": "2026-11-26T16:59:42Z",
       "merged_at": "2026-04-24T14:55:21Z",
       "head_sha": "c951453c211bcfc303a55ed907bcbc1e5e94b43c",
       "review": {
@@ -123849,7 +123851,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:3ee386e082eba2c30fb0ba66a2cda51e529f48bb787349c83249c47a13c20abf",
+        "source_fingerprint": "sha256:2eb1493ced16c220ed00cb480078472f4014c1101e059430b2813ee229eb8d88",
         "collector_version": 1
       }
     },
@@ -124274,9 +124276,9 @@
         "authored-pr"
       ],
       "created_at": "2026-04-28T19:52:03Z",
-      "updated_at": "2026-06-29T11:57:04Z",
+      "updated_at": "2026-11-27T19:25:29Z",
       "merged_at": null,
-      "head_sha": "099ecf7cdf718453b17a927cd1c9b10b95fdb82e",
+      "head_sha": "1a04c32af7f3979eb949faa229fc8fbafc3a80e0",
       "review": {
         "count": 0,
         "states": [],
@@ -124284,10 +124286,9 @@
         "commented_paths": []
       },
       "files": {
-        "count": 4,
+        "count": 3,
         "complete": true,
         "paths": [
-          ".coverage-baseline",
           "sdk/token_bridge_test.go",
           "sdk/vaa/chainid_test.go",
           "sdk/vaa/payloads_test.go"
@@ -124323,7 +124324,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:3cada0dffdfbf6728ebed6ef970c3a910bc7b1edc4f7b8d5851792aaeef0f2e0",
+        "source_fingerprint": "sha256:012dfaef7e6ed50697d5e8d4b98d9a91cbb18c192c49ccccc8ef3901d7d07994",
         "collector_version": 1
       }
     },
@@ -127636,7 +127637,7 @@
         "authored-pr"
       ],
       "created_at": "2026-05-21T13:42:41Z",
-      "updated_at": "2026-11-20T15:58:36Z",
+      "updated_at": "2026-11-26T15:52:35Z",
       "merged_at": null,
       "head_sha": "cd3a024339fc9a445e0e66f3480264f84212f965",
       "review": {
@@ -127679,7 +127680,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:7a6a23897f3d8d7ca8a212205489451050a76cd025ff832af471b3b38d376b46",
+        "source_fingerprint": "sha256:bf63ce6eabfa5b36d091de5127ea8a6059a1a442c62bd07f9e1bb047253a7a0f",
         "collector_version": 1
       }
     },
@@ -128502,7 +128503,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-05-28T13:50:29Z",
-      "updated_at": "2026-05-28T18:28:18Z",
+      "updated_at": "2026-11-26T16:59:48Z",
       "merged_at": "2026-05-28T18:28:18Z",
       "head_sha": "4506260e88df1d3245a0a3ebc5f6c9ad73345dd2",
       "review": {
@@ -128536,7 +128537,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:468a6797ebf2f86b7f09c81ac094482774494e15851dd33f3440aa3edf909299",
+        "source_fingerprint": "sha256:f9cf3028dd5c1af80c84b77b81fde06a59e1aba1e3c516a322fe8ac362d69d2c",
         "collector_version": 1
       }
     },
@@ -128814,7 +128815,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-06-05T22:32:30Z",
-      "updated_at": "2026-06-17T15:15:06Z",
+      "updated_at": "2026-11-26T16:58:12Z",
       "merged_at": "2026-06-17T15:15:06Z",
       "head_sha": "cb0a6c7800b85297be891970246ea12fa22d2575",
       "review": {
@@ -128904,7 +128905,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:18458010f92fac77812a46abcdb1e3ceb84e8bfaf765a3cd3149294ded930012",
+        "source_fingerprint": "sha256:ab5b86a6c505fc26962a78640923b038db705dc14d65b119a513a90e6b2cc490",
         "collector_version": 1
       }
     },
@@ -130839,7 +130840,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-07-03T14:29:57Z",
-      "updated_at": "2026-08-04T17:23:03Z",
+      "updated_at": "2026-11-26T16:58:14Z",
       "merged_at": null,
       "head_sha": "f18adbec97fcdf21754d06b28f93e45ed0c1800a",
       "review": {
@@ -130897,7 +130898,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:e8d0b0e764e105f4303b9c141751b0f1dc9933f80d8a9aed2fb96f9db939d0b4",
+        "source_fingerprint": "sha256:2e1db89a842f79166b883f011dca3e6fc98f9502044d27a4aa52851fdd88ea60",
         "collector_version": 1
       }
     },
@@ -130913,7 +130914,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-07-03T21:35:50Z",
-      "updated_at": "2026-07-15T10:16:17Z",
+      "updated_at": "2026-11-26T16:58:18Z",
       "merged_at": "2026-07-15T10:16:17Z",
       "head_sha": "38599b1d52ddaf6f5111f96ba078a4d986ca22fe",
       "review": {
@@ -130969,7 +130970,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:07185cbc2bd2c0d5c75acd7bd12512b63c024d31d526cebc03cef10befaf753b",
+        "source_fingerprint": "sha256:480bdae6378aad9075e8837a003af1065828bb363163eb41550f7de60f1d9895",
         "collector_version": 1
       }
     },
@@ -131612,9 +131613,9 @@
         "authored-pr"
       ],
       "created_at": "2026-07-21T16:19:30Z",
-      "updated_at": "2026-07-30T12:11:57Z",
+      "updated_at": "2026-11-27T19:19:05Z",
       "merged_at": null,
-      "head_sha": "b1e6c700d662554f8da7ba0ea488005d2d3dbc7e",
+      "head_sha": "1f3877eab0685a081d60eca2e82b6f8f37c02a0c",
       "review": {
         "count": 0,
         "states": [],
@@ -131631,7 +131632,7 @@
         "language_changes": {
           "python": {
             "files": 1,
-            "changed_lines": 3,
+            "changed_lines": 7,
             "direct_review_paths": [],
             "evidence_level": "direct-contribution"
           }
@@ -131667,7 +131668,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:6e89d229661fa4f8402cec78fab531b557f63e2b0483b182140a0a7e37ee1c0f",
+        "source_fingerprint": "sha256:a42fab9a76e16c0f5a96a513e70553bfa6bfd6c0c3a2b029115d431d99740d26",
         "collector_version": 1
       }
     },
@@ -131919,7 +131920,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-07-29T17:56:12Z",
-      "updated_at": "2026-08-17T17:56:42Z",
+      "updated_at": "2026-11-26T16:58:24Z",
       "merged_at": null,
       "head_sha": "1892ae135a23649a50fea02b8378ffac2dd17186",
       "review": {
@@ -131980,7 +131981,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:6609a68a5f67bcd230e7031b02306b184853d66f130fbeeae5e3e865a98c5b63",
+        "source_fingerprint": "sha256:d14fdf976d05ca358eabff44b963d0bc909233b73e330d52502e18f3fe08af13",
         "collector_version": 1
       }
     },
@@ -133001,9 +133002,9 @@
         "authored-pr"
       ],
       "created_at": "2026-08-18T16:02:27Z",
-      "updated_at": "2026-08-18T17:59:05Z",
+      "updated_at": "2026-11-27T20:01:36Z",
       "merged_at": null,
-      "head_sha": "2c320fa667fc81616e777f864e9f37cb096d5a3f",
+      "head_sha": "8b02e0d26481244b3b20038530e06e99aa83e8f1",
       "review": {
         "count": 0,
         "states": [],
@@ -133025,7 +133026,7 @@
         "language_changes": {
           "go": {
             "files": 1,
-            "changed_lines": 76,
+            "changed_lines": 74,
             "direct_review_paths": [],
             "evidence_level": "direct-contribution"
           }
@@ -133052,7 +133053,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:008b9e2e42d57359bb04e0b1d87f84fdc342f62e809d74e2ab854a7d48a9a395",
+        "source_fingerprint": "sha256:2524eef11621051bc9e424c7089acde5d1541d043411d632519de0f675176e42",
         "collector_version": 1
       }
     },
@@ -133068,7 +133069,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-09-10T13:33:35Z",
-      "updated_at": "2026-10-07T16:39:40Z",
+      "updated_at": "2026-11-26T16:58:43Z",
       "merged_at": "2026-10-07T16:39:39Z",
       "head_sha": "2cabd5f0727e8e59d444493f0ed5001f96467969",
       "review": {
@@ -133117,7 +133118,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:f900148fa276d974faf3982fcd32455cf2812b8caa44369ff123358405de8177",
+        "source_fingerprint": "sha256:06bded19a3a99bb8b7b7fd8813b56b8650811d8db141e1c07962b807ac0bffb3",
         "collector_version": 1
       }
     },
@@ -133197,7 +133198,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-09-25T15:07:51Z",
-      "updated_at": "2026-09-30T14:27:20Z",
+      "updated_at": "2026-11-26T16:58:40Z",
       "merged_at": "2026-09-30T14:27:20Z",
       "head_sha": "a77b026fa29765f36d0135f7a8e926f40dfce5bf",
       "review": {
@@ -133234,7 +133235,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:c3dd0ff2edda0aabff98636932c82f764ef5ae842c8d4f54738d1cc488b8f878",
+        "source_fingerprint": "sha256:6f7cdd18b410e313f416db059e7e4b382d0524b5a031c02cd88e20c001765b38",
         "collector_version": 1
       }
     },
@@ -134281,7 +134282,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-11-03T05:26:55Z",
-      "updated_at": "2026-11-04T13:46:42Z",
+      "updated_at": "2026-11-26T16:58:02Z",
       "merged_at": "2026-11-04T13:46:41Z",
       "head_sha": "3314c38c595285199992d59fefb0e204d7921958",
       "review": {
@@ -134329,7 +134330,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:9a7021a39d1a820b1f7c1543a751124a366348f31c696ef798ab77c6a7d84e58",
+        "source_fingerprint": "sha256:73b9ea9a53922346b36a22d68b790ff8ead2d84727f2a79df9e921e15aa78517",
         "collector_version": 1
       }
     },
@@ -134448,13 +134449,13 @@
       "number": 5114,
       "url": "https://github.com/wormhole-foundation/wormhole/pull/5114",
       "title": "node: Update coverage baseline",
-      "state": "open",
+      "state": "closed",
       "relations": [
         "authored-pr"
       ],
       "created_at": "2026-11-13T14:10:07Z",
-      "updated_at": "2026-11-13T20:03:05Z",
-      "merged_at": null,
+      "updated_at": "2026-11-26T14:04:50Z",
+      "merged_at": "2026-11-26T14:04:50Z",
       "head_sha": "41face3c981424f6c5e40f55c78a30ad275ae69b",
       "review": {
         "count": 0,
@@ -134483,7 +134484,55 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:1c6c8f34fad885dd2416d427e8952f7f88de43a5ac1f2aff23b85a3ed0d86801",
+        "source_fingerprint": "sha256:b4b8f022e1cc14a791603847caf9f9bb757c5a3bcfd2bebb6b555b725d57d987",
+        "collector_version": 1
+      }
+    },
+    {
+      "id": "github-pr-wormhole-foundation-wormhole-5123",
+      "kind": "pull-request",
+      "project": "wormhole-foundation/wormhole",
+      "number": 5123,
+      "url": "https://github.com/wormhole-foundation/wormhole/pull/5123",
+      "title": "chore: remove johnsaigle from CODEOWNERS",
+      "state": "closed",
+      "relations": [
+        "authored-pr"
+      ],
+      "created_at": "2026-11-24T17:26:13Z",
+      "updated_at": "2026-11-25T14:46:25Z",
+      "merged_at": "2026-11-25T14:46:25Z",
+      "head_sha": "acb244399045108ab842fca36357bd119e160277",
+      "review": {
+        "count": 0,
+        "states": [],
+        "inline_comment_count": 0,
+        "commented_paths": []
+      },
+      "files": {
+        "count": 1,
+        "complete": true,
+        "paths": [
+          ".github/CODEOWNERS"
+        ],
+        "flagged": {
+          ".github/CODEOWNERS": "documentation"
+        },
+        "language_changes": {}
+      },
+      "assertions": [
+        {
+          "tag": "bridge",
+          "category": "domain",
+          "evidence_level": "repository-context",
+          "evidence": [
+            "repository-default"
+          ]
+        }
+      ],
+      "provenance": {
+        "source": "github-api",
+        "source_fingerprint": "sha256:e3e8be33a641cba38ae2c716104c3b34c1f169a42b9ce0d95e3ad425ca615360",
         "collector_version": 1
       }
     },

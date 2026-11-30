@@ -19,12 +19,12 @@
     },
     "bridge": {
       "category": "domain",
-      "records": 654,
+      "records": 655,
       "evidence": {
         "direct-contribution": 0,
         "direct-review": 0,
         "reviewed-pr-scope": 0,
-        "repository-context": 654
+        "repository-context": 655
       }
     },
     "cosmos": {

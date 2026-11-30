@@ -452,54 +452,54 @@
  },
  "last_incremental": {
   "wormhole-foundation/wormhole": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "wormhole-foundation/native-token-transfers": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "wormhole-foundation/example-liquidity-layer": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "wormhole-foundation/wormhole-solidity-sdk": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "m0-platform/solana-m": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "m0-platform/solana-m-extensions": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "stx-labs/clarity-go": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "commonwarexyz/monorepo": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "ghostfolio/ghostfolio": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   },
   "aces/Loris": {
-   "authored-pr": "2026-11-23T18:56:44.286Z",
-   "reviewed-pr": "2026-11-23T18:56:44.286Z",
-   "authored-issue": "2026-11-23T18:56:44.286Z"
+   "authored-pr": "2026-11-30T19:55:26.286Z",
+   "reviewed-pr": "2026-11-30T19:55:26.286Z",
+   "authored-issue": "2026-11-30T19:55:26.286Z"
   }
  }
 }

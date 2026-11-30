@@ -71,9 +71,9 @@
     },
     {
       "project": "wormhole-foundation/wormhole",
-      "records": 491,
+      "records": 492,
       "relations": {
-        "authored-pr": 249,
+        "authored-pr": 250,
         "reviewed-pr": 302,
         "authored-issue": 10
       },
@@ -227,12 +227,12 @@
       },
       "domains": {
         "bridge": {
-          "records": 491,
+          "records": 492,
           "evidence": {
             "direct-contribution": 0,
             "direct-review": 0,
             "reviewed-pr-scope": 0,
-            "repository-context": 491
+            "repository-context": 492
           }
         }
       }
