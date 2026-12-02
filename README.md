@@ -102,6 +102,8 @@ Machine-readable exports: [summary](dist/summary.json) · [events](dist/events.j
 
 - [fix(header_allowlist): strip headers stored under non-canonical keys](https://github.com/paradigmxyz/iron-proxy/pull/325) (low)
   Reported that http.Header.Del canonicalization let headers stored under non-canonical keys survive header_allowlist stripping while still being reported in stripped_headers.
+- [fix(mcp): reject JSON-RPC bodies with ambiguous object keys](https://github.com/paradigmxyz/iron-proxy/pull/330) (high)
+  Reported that encoding/json resolves duplicate JSON-RPC object keys case-insensitively (last match wins), letting a request with case-variant params/METHOD keys pass the tool allowlist on the benign view while the original bytes execute a denied tool upstream; upstream added a malformed-body check for ambiguous keys and credited the report.
 
 # Audit Reports
 

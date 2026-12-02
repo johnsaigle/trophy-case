@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "events.jsonl",
-  "event_count": 40,
+  "event_count": 41,
   "map": {
     "minimum_event_count": 2,
     "categories": [
@@ -54,7 +54,7 @@
       "id": "go",
       "label": "Go",
       "category": "language",
-      "count": 14,
+      "count": 15,
       "event_ids": [
         "audit-boostylabs-tricorn-2023",
         "audit-mars-protocol-custom-modules-2022",
@@ -65,6 +65,7 @@
         "audit-sifchain-margin-2022",
         "audit-zetachain-node-2023",
         "bug-report-paradigmxyz-iron-proxy-325",
+        "bug-report-paradigmxyz-iron-proxy-330",
         "code-review-clarity-go-parser",
         "proposal-wormhole-foundation-wormhole-4878",
         "proposal-wormhole-foundation-wormhole-5070",
@@ -192,6 +193,16 @@
         "tool-go-unmaintained",
         "tool-hermit",
         "tool-locked-in"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "category": "domain",
+      "count": 2,
+      "event_ids": [
+        "bug-report-paradigmxyz-iron-proxy-330",
+        "tool-skill-issues"
       ]
     },
     {
@@ -401,15 +412,6 @@
       "count": 1,
       "event_ids": [
         "tool-nvim-sast"
-      ]
-    },
-    {
-      "id": "security",
-      "label": "Security",
-      "category": "domain",
-      "count": 1,
-      "event_ids": [
-        "tool-skill-issues"
       ]
     },
     {
@@ -809,6 +811,14 @@
       "count": 1,
       "event_ids": [
         "audit-mayachain-node-2023"
+      ]
+    },
+    {
+      "source": "go",
+      "target": "security",
+      "count": 1,
+      "event_ids": [
+        "bug-report-paradigmxyz-iron-proxy-330"
       ]
     },
     {
