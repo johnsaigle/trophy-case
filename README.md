@@ -21,9 +21,9 @@ security engineering and source code reviews.
     - [Commonware](#commonware)
     - [Other Projects](#other-projects)
   - [McGill University (2015-2020)](#mcgill-university-2015-2020)
-  - [Bug Hunting](#bug-hunting)
-    - [Ghostfolio](#ghostfolio)
-    - [Paradigm / iron-proxy](#paradigm-iron-proxy)
+- [Bug Hunting](#bug-hunting)
+  - [Ghostfolio](#ghostfolio)
+  - [Paradigm / iron-proxy](#paradigm-iron-proxy)
 - [Audit Reports](#audit-reports)
 - [Technical Writing](#technical-writing)
   - [Asymmetric Research](#asymmetric-research)
@@ -91,14 +91,14 @@ Machine-readable exports: [summary](dist/summary.json) · [events](dist/events.j
 
 - [LORIS Neuroimaging Software](https://github.com/aces/Loris/pulls?q=is%3Apr+author%3Ajohnsaigle+is%3Aclosed+label%3A%22Category%3A+Security%22) (407 merged PRs, 207 issues)
 
-## Bug Hunting
+# Bug Hunting
 
-### Ghostfolio
+## Ghostfolio
 
 - [Ghostfolio: insecure randomness for new passwords](https://github.com/ghostfolio/ghostfolio/discussions/3192) (medium)
   Password generation used insecure randomness; reported and fixed via PR.
 
-### Paradigm / iron-proxy
+## Paradigm / iron-proxy
 
 - [fix(header_allowlist): strip headers stored under non-canonical keys](https://github.com/paradigmxyz/iron-proxy/pull/325) (low)
   Reported that http.Header.Del canonicalization let headers stored under non-canonical keys survive header_allowlist stripping while still being reported in stripped_headers.

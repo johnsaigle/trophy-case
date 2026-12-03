@@ -160,7 +160,7 @@ for (const org of EMPLOYERS) {
   }
 
   if (org === "Independent") {
-    lines.push(`## Bug Hunting`, ``);
+    lines.push(`# Bug Hunting`, ``);
     for (const e of evs) {
       const url = evUrl(e);
       const sev = e.severity ? ` (${e.severity})` : "";
@@ -196,7 +196,7 @@ for (const org of EMPLOYERS) {
 // attribution without spawning "As part of X" employer sections.
 const huntEvents = contributionEvents.filter((e) => !EMPLOYERS.includes(e.org));
 if (huntEvents.length) {
-  lines.push(`## Bug Hunting`, ``);
+  lines.push(`# Bug Hunting`, ``);
   const huntGroups = {};
   for (const e of huntEvents) {
     let label;
@@ -209,7 +209,7 @@ if (huntEvents.length) {
     (huntGroups[label] = huntGroups[label] || []).push(e);
   }
   for (const label of Object.keys(huntGroups)) {
-    lines.push(`### ${label}`, ``);
+    lines.push(`## ${label}`, ``);
     for (const e of huntGroups[label]) {
       const url = evUrl(e);
       const sev = e.severity ? ` (${e.severity})` : "";
