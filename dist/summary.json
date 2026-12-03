@@ -16,10 +16,10 @@
     }
   },
   "contributions": {
-    "records": 2017,
+    "records": 2018,
     "projects": 10,
-    "authored_prs": 816,
-    "merged_authored_prs": 614,
+    "authored_prs": 817,
+    "merged_authored_prs": 617,
     "inline_review_comments": 3586,
     "reviewed_prs": 1256,
     "issues": 256

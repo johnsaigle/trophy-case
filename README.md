@@ -34,7 +34,7 @@ security engineering and source code reviews.
 
 - **Audits:** 9 published reports as primary auditor, including 4 critical findings in ZetaChain Node and 1 critical finding in Groth16 Verifier and 1 critical finding in Maya Node ETH Router.
 - **Code review:** reviewed 1,256 public pull requests, leaving 3,586 inline comments across 712 of them.
-- **Authored:** 816 public pull requests, 614 merged.
+- **Authored:** 817 public pull requests, 617 merged.
 
 | Area | Work | PRs |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Machine-readable exports: [summary](dist/summary.json) · [events](dist/events.j
 
 ### Wormhole
 
-- [Wormhole Guardian](https://github.com/wormhole-foundation/wormhole/pulls/johnsaigle) (187 merged PRs, 10 issues, 120 reviews in 2026)
+- [Wormhole Guardian](https://github.com/wormhole-foundation/wormhole/pulls/johnsaigle) (190 merged PRs, 10 issues, 120 reviews in 2026)
 - [Review: Canton chain integration](https://github.com/wormholelabs-xyz/wormhole/pull/55)
   Substantial review and design feedback on the Canton integration PR (developed on the WormholeLabs fork).
 - [Wormhole Native Token Transfers](https://github.com/wormhole-foundation/native-token-transfers/pulls?q=is%3Apr+author%3Ajohnsaigle) (18 merged PRs, 25 issues, 11 reviews in 2026)
