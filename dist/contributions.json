@@ -132345,7 +132345,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-08-03T21:33:00Z",
-      "updated_at": "2026-11-17T05:28:28Z",
+      "updated_at": "2026-12-02T14:54:55Z",
       "merged_at": null,
       "head_sha": "307a9d6fe234e2c8e2d42a557dde0627e35c7ee8",
       "review": {
@@ -132414,7 +132414,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:8d7e9e921bb93f70be31ef2d1eaa0062bd2771d37010470ad3587f813a1bd122",
+        "source_fingerprint": "sha256:d56cb08bc739de1cfe7d95be572ef1f5d93bed6336eb377f4198dd08a27c9e77",
         "collector_version": 1
       }
     },
@@ -133518,7 +133518,7 @@
         "reviewed-pr"
       ],
       "created_at": "2026-10-12T12:40:07Z",
-      "updated_at": "2026-11-13T18:18:28Z",
+      "updated_at": "2026-12-02T14:24:59Z",
       "merged_at": null,
       "head_sha": "c181f6fa403f7b9faf49480c415b1dfe1cd02255",
       "review": {
@@ -133606,7 +133606,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:118cf49e41a9a5ca28752529c151540052eb72d842dc86689621744da9c6f0bc",
+        "source_fingerprint": "sha256:15d6d814d253a92fb796e30872bf4e643912cb40f696a845b80865f9d55a44ec",
         "collector_version": 1
       }
     },
