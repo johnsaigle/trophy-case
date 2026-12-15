@@ -420,7 +420,7 @@
         "authored-issue"
       ],
       "created_at": "2018-10-22T20:45:24Z",
-      "updated_at": "2026-08-31T18:19:11Z",
+      "updated_at": "2026-12-10T14:07:06Z",
       "assertions": [
         {
           "tag": "web",
@@ -433,7 +433,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:6411a42eb098529843ee3fe1023f804c55d881a50fbd48963606aa606d0c99ac",
+        "source_fingerprint": "sha256:0ec5cc68dfd51e21df605609c9cfa0f15db3bc38fe9dca48f92165c82dd47504",
         "collector_version": 1
       }
     },
