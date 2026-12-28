@@ -127302,13 +127302,13 @@
       "number": 4822,
       "url": "https://github.com/wormhole-foundation/wormhole/pull/4822",
       "title": "node: Validate and sanitize RPC URLs",
-      "state": "open",
+      "state": "closed",
       "relations": [
         "authored-pr",
         "reviewed-pr"
       ],
       "created_at": "2026-05-20T20:46:31Z",
-      "updated_at": "2026-07-23T11:54:23Z",
+      "updated_at": "2026-12-22T21:35:52Z",
       "merged_at": null,
       "head_sha": "1f43285bf048d16fb774c5542461255fb90971c6",
       "review": {
@@ -127417,7 +127417,7 @@
       ],
       "provenance": {
         "source": "github-api",
-        "source_fingerprint": "sha256:7bb0d03eb0d65c8e4a36bbb477d9c7009eb87e07c399a1850c21f9d8f373bbb3",
+        "source_fingerprint": "sha256:1f4e72497e36663d86fe0e260bbd346e02b96e6ea021a197616a87e1d9534f2e",
         "collector_version": 1
       }
     },
